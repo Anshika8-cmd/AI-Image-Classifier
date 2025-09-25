@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Image Classifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>AI Image Classifier</h1>
+        <p>Upload an image of a building, forest, glacier, mountain, sea, or street.</p>
+
+        <div class="image-preview-container">
+            <img id="image-preview" src="" alt="Image Preview">
+            <span id="preview-text">Image Preview</span>
+        </div>
+
+        <input type="file" id="image-upload" accept="image/*" style="display: none;">
+        <label for="image-upload" class="button select-button">Select Image</label>
+
+        <button id="classify-btn" class="button classify-button" disabled>Classify</button>
+
+        <div id="result-container">
+            </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
